@@ -1,0 +1,24 @@
+1
+101 Place Way
+300000
+1600
+3
+house
+1000
+false
+2
+202 Heart Place
+250000
+700
+2
+condo
+23
+false
+3
+363 Money Street
+900000
+15000
+10
+commercial
+1000
+false
